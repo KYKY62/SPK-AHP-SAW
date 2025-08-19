@@ -12,5 +12,8 @@ Analytical Hierarchy Process (AHP) menyusun prioritas melalui perbandingan berpa
 2. Management User
 3. Cetak
 
+# Contact
+📨 rizkysrg62@gmail.com
+
 # Preview
 <img width="1918" height="903" alt="1 spkahpsaw" src="https://github.com/user-attachments/assets/eb4a33a5-f090-4046-ab9c-1c0597c0e25a" />
